@@ -202,8 +202,15 @@ python random.py
 		year={2022}
 	}
 	
-## Stargazers over time
-[![Stargazers over time](https://starchart.cc/fangvv/VN-MADDPG.svg)](https://starchart.cc/fangvv/VN-MADDPG)
+## Star History
+
+<a href="https://www.star-history.com/?repos=fangvv%2FVN-MADDPG&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fangvv/VN-MADDPG&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=fangvv/VN-MADDPG&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=fangvv/VN-MADDPG&type=date&legend=top-left" />
+ </picture>
+</a>
 
 ## For more
 
