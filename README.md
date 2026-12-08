@@ -201,7 +201,8 @@ python random.py
 		volume={46},
 		number={2},
 		pages={64--72},
-		year={2022}
+		year={2022},
+		doi={10.11860/j.issn.1673-0291.20210070}
 	}
 	
 ## Star History

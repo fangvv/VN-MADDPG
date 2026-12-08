@@ -1,0 +1,25 @@
+cff-version: "1.2.0"
+message: "If you use this code in your research, please cite the paper below."
+title: "VN-MADDPG"
+type: "software"
+authors:
+  - name: "方维维"
+  - name: "王云鹏"
+  - name: "张昊"
+  - name: "孟娜"
+repository-code: "https://github.com/fangvv/VN-MADDPG"
+url: "https://fangvv.github.io/VN-MADDPG/"
+preferred-citation:
+  type: "article"
+  title: "基于多智能体深度强化学习的车联网通信资源分配优化"
+  authors:
+    - name: "方维维"
+    - name: "王云鹏"
+    - name: "张昊"
+    - name: "孟娜"
+  journal: "北京交通大学学报"
+  year: 2022
+  volume: "46"
+  issue: "2"
+  start: "64"
+  end: "72"
