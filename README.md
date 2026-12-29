@@ -2,6 +2,8 @@
 
 [![GitHub](https://img.shields.io/badge/Project_Homepage-181717?logo=github)](https://github.com/fangvv/VN-MADDPG) — [https://github.com/fangvv/VN-MADDPG](https://github.com/fangvv/VN-MADDPG)
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 ![Vehicular V2V/V2I spectrum reuse: each V2V link reuses the subband of the same-index V2I link and continuously adapts its transmit power, coordinated by centralized training and decentralized execution](assets/spectrum_sharing.gif)
 
 This is the source code for our paper: **基于多智能体深度强化学习的车联网通信资源分配优化**. A brief introduction of this work is as follows:
